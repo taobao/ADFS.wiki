@@ -11,3 +11,5 @@
 [5. 部署方法](https://github.com/taobao/ADFS/wiki/5.-%E9%83%A8%E7%BD%B2%E6%96%B9%E6%B3%95)
 
 [6. 路线演进](https://github.com/taobao/ADFS/wiki/6.-%E8%B7%AF%E7%BA%BF%E6%BC%94%E8%BF%9B)
+
+[7. 开发人员](https://github.com/taobao/ADFS/wiki/7.-%E5%BC%80%E5%8F%91%E4%BA%BA%E5%91%98)
